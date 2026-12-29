@@ -127,7 +127,7 @@ variants. These considerations apply when ML-DSA is used for TLS.
 # IANA Considerations
 
 This document requests new entries to the TLS SignatureScheme registry,
-according to the procedures in {{Section 6 of RFC9847}}.
+according to the procedures in {{Section 13 of RFC9847}}.
 
 | Value   | Description | Recommended | Reference      |
 |---------|-------------|-------------|----------------|
